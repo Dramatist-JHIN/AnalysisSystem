@@ -1,0 +1,22 @@
+# 虚拟环境
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# 大安装包/临时文件
+*.deb
+*.iso
+*.zip
+*.tar.gz
+
+# Git 相关
+.git/
+
+# IDE 配置
+.vscode/
+.idea/
+
+# 数据文件（如果data目录有大文件，可按需忽略）
+# data/*.csv
+# data/*.json
